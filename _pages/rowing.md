@@ -104,6 +104,16 @@ header_img: https://piwigo.schickl.de/i.php?/upload/2023/12/29/20231229103023-02
 
 ![20260430Ötzbachbrücke](https://piwigo.schickl.de/i.php?/upload/2026/05/02/20260502111010-543457ac-me.jpg)
 
+Spüren...
+
+Vielleicht fließt die Zeit wie ein Fluss.
+
+Oder ist es das eigene Leben, das dahinfließt?
+
+Oder vielleicht die Zeit, in der wir leben, die gesellschaft?
+
+Ich weiß es nicht...
+
 
 # 2 無次元・・・
 
