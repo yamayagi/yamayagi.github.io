@@ -4140,3 +4140,48 @@ weiter hier sein
 wie schön, Nordwand
 
 Danke!
+
+
+
+# 161 Ein sanfter blauer Himmel und der kleine Mond
+
+Am Morgen öffne ich die Shoji(japanische Siebetüren aus Holz und Papier) und mache meine Dehnübungen.
+
+Das Blau des Himmels und das Weiß des Schnee.
+
+Wow!
+
+ "Schneemorgen
+
+  Sanft blauer Himmel
+
+  Ein kleiner Mond"
+
+Über einem Strommast sehe ich einen kleinen Mond...
+
+Ein niedlicher Mond in Japan.
+
+Auch das Blau des Himmels ist sanft, fast zart.
+
+Japan...
+
+
+優しい青空と月
+
+朝、障子を開けてストレッチ。
+
+空の青と雪の白。
+
+うわっ！
+
+「雪の朝　やさしい青空　小さな月」
+
+電柱の上に小さな月が見えた・・・。
+
+日本のかわいい月。
+
+空の色もやさしい水色。
+
+日本だぁ・・・。
+
+  
