@@ -4184,4 +4184,49 @@ Japan...
 
 日本だぁ・・・。
 
+
+
+# danke
+
+Ein kräftiger Windstoß. 
+Der Regen fällt schräg.
+
+Nach einer Weile hört der Regen auf.
+
+In der Ferne.
+Unter den grauen Wolken
+wird ein heller Streifen Himmel sichtbar!
+
+"danke
+
+ wohltuende Sonne
+
+ so warm..."
+
+ Unbemerkt durch die Wolken hindurch.
+ Die Wärme der Sonne.
+
+ Blendend hell...
+
+ Stromleitungen, Sonne, der Himmel über Japan.
+
+
+ 「ありがとう」
+
+ びゅーっと風が吹いて、雨が斜めに降り始めた。
+
+ しばらくすると雨が上がった。
+
+ 遠くの空。
+
+ ねずみ色の雲の下から明るい空が見えてきた！
+
+ 「ありがとう　恵みの太陽　あたたかい・・・」
+
+ 知らない間に雲を通り越えて、太陽のあたたかさ。
+
+ まぶしい・・・。
+
+ 電線、太陽、日本の空。
+
   
