@@ -4210,6 +4210,7 @@ wird ein heller Streifen Himmel sichtbar!
 
  Stromleitungen, Sonne, der Himmel über Japan.
 
+![20261229sonnejapan](https://piwigo.schickl.de/i.php?/upload/2026/12/30/20261230115940-13832ab0-me.jpg)
 
  「ありがとう」
 
