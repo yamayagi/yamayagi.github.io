@@ -4290,7 +4290,7 @@ Die Shoji öffnen.
 
   Sein Ziel. Mein Ziel...
 
-  ![20261230atakanoumi](https://piwigo.schickl.de/i.php?/upload/2026/12/31/20261231050324-524e95aa-me.jpg)
+![20261230lebenskraft](https://piwigo.schickl.de/i.php?/upload/2026/12/31/20261231050324-524e95aa-me.jpg)
 
 「生きる力！」
 
