@@ -4241,7 +4241,7 @@ Die Shoji öffnen.
 
  oder tiefblauer Himmel?
  
- Beide ist schön..."
+ Beides ist schön..."
 
  Kalt.
 
@@ -4268,7 +4268,7 @@ Die Shoji öffnen.
  Ich weiß es nicht.
 
 
- Am Abend tauchte ich überraschend(?) beim Klassentreffen meiner ehemaligen Shühler auf.
+ Am Abend tauchte ich überraschend(?) beim Klassentreffen meiner ehemaligen Schüler auf.
 
  "In 20 Jahren?!
  
@@ -4282,9 +4282,9 @@ Die Shoji öffnen.
    
    Lebenskraft!"
 
-  "Europa ist so teuer. Ich war noch nie in Ausland. In 20 Jahren möchte ich einmal dorthin..."
+  "Europa ist so teuer. Ich war noch nie im Ausland. In 20 Jahren möchte ich einmal dorthin..."
 
-  "In 20 Jahren?! Ob ich ünerhaupt noch lebe?"
+  "In 20 Jahren?! Ob ich überhaupt noch lebe?"
 
   "Sensei, natürlich!"
 
