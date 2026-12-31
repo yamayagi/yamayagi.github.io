@@ -4230,4 +4230,112 @@ wird ein heller Streifen Himmel sichtbar!
 
  電線、太陽、日本の空。
 
+
+# 163 Lebenskraft!
+
+Kaffee. Dehnen.
+
+Die Shoji öffnen.
+
+"Hellblauer Himmel
+
+ oder tiefblauer Himmel?
+ 
+ Beide ist schön..."
+
+ Kalt.
+
+ Es ist kalt, aber es ist mein Zuhause.
+
+ Mein eigener Platz.
+
+ Schreinen.
+
+ Lehrerin.
+
+ Bergwanderführerin.
+
+ Ist es das Schreiben...?
+
+ Meine Rolle...?
+
+ In Tirol.
+
+ In Japan.
+
+ Und Berlin...?
+
+ Ich weiß es nicht.
+
+
+ Am Abend tauchte ich überraschend(?) beim Klassentreffen meiner ehemaligen Shühler auf.
+
+ "In 20 Jahren?!
+ 
+  Die Worte von Mitsuru
+  
+  geben mir Kraft!"
+
+  "'In 20 Jahren?!'
+  
+   Die Worte von Mitsuru
+   
+   Lebenskraft!"
+
+  "Europa ist so teuer. Ich war noch nie in Ausland. In 20 Jahren möchte ich einmal dorthin..."
+
+  "In 20 Jahren?! Ob ich ünerhaupt noch lebe?"
+
+  "Sensei, natürlich!"
+
+  Sein Ziel. Mein Ziel...
+
+  ![20261230atakanoumi](https://piwigo.schickl.de/i.php?/upload/2026/12/31/20261231050324-524e95aa-me.jpg)
+
+「生きる力！」
+
+コーヒー、ストレッチ。
+
+障子を開けてみる。
+
+「水色か　真っ青の空　どっちもいい・・・」
+
+寒い。
+
+寒いけれども、自分の家。
+
+自分の場所。
+
+書くこと。
+
+先生。
+
+山歩きガイド。
+
+書くことなのかな・・・？
+
+自分の役割・・・？
+　
+ チロルで
+　
+ 日本で
+　
+ ベルリンは・・・？？
+　
+ わからない。
+
+
+夕方、教え子の同窓会にびっくりで（？）登場した。
+
+「20年後？！　充の言葉　力わく！」
+
+「「20年後？！」　充の言葉　生きる力！」
+
+「ヨーロッパは高いので。一度も海外旅行に行ったことがないんです、20年後に・・・。」
+
+「20年後？！　生きてるかな？」
+
+「先生、大丈夫です。」
+
+彼の目標、自分の目標・・・。
   
