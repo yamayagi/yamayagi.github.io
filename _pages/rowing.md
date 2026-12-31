@@ -4249,7 +4249,7 @@ Die Shoji öffnen.
 
  Mein eigener Platz.
 
- Schreinen.
+ Schreiben.
 
  Lehrerin.
 
@@ -4316,13 +4316,13 @@ Die Shoji öffnen.
 
 自分の役割・・・？
 　
- チロルで
+チロルで
 　
- 日本で
+日本で
 　
- ベルリンは・・・？？
+ベルリンは・・・？？
 　
- わからない。
+わからない。
 
 
 夕方、教え子の同窓会にびっくりで（？）登場した。
