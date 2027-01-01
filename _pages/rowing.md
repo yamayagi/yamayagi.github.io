@@ -4338,4 +4338,69 @@ Die Shoji öffnen.
 「先生、大丈夫です。」
 
 彼の目標、自分の目標・・・。
+
+
+# 164 Der Wind
+
+Neujahr.
+
+Auf dem Deich dem Meer entgegen.
+
+Starker Wind.
+Regen.
+Hohe Wellen.
+
+Das Meer ist aufgewühlt.
+
+Einatmen.
+Ausatmen.
+
+Meine eigene Zeit.
+
+Möwen über dem Meer.
+
+Gegen den Wind.
+Mit dem Wind.
+
+Immer wieder hin und her.
+
+Und dann fliegen sie davon...
+
+Ich gehe gegenden Wind zum Meer.
+
+Hmm...!!!
+
+Ich drehe mich um.
+
+Wow! Der Wind vom Meer drückt mich nach vorne!
+
+![20270101wind](https://piwigo.schickl.de/i.php?/upload/2027/01/01/20270101065224-d7f76e1a-me.jpg)
+
+「風」
+
+元旦。
+
+海に向かって堤防をゆく。
+
+「大荒れの　海に向かいて　息をする・・・」
+
+ふぅぅぅぅ・・・。
+
+自分の時間。
+
+「元旦の　安宅の浜に　かもめゆく！」
+
+かもめが、風に向かって、風に乗って、何度も何度も目の前を行ったり来たり。
+
+そして、飛んでいった・・・。
+
+「向かい風　追い風よりも　心地いい・・・？！」
+
+海からの風に向かって歩く。
+
+うーん・・・！！！
+
+海に背中を向けて歩く。
+
+うわーっ、押されるぅ！
   
