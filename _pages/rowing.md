@@ -4403,4 +4403,29 @@ Wow! Der Wind vom Meer drückt mich nach vorne!
 海に背中を向けて歩く。
 
 うわーっ、押されるぅ！
+
+
+# 165 Der erste Schritt
+
+Wind und Kälte.
+Ich gehe trotzdem hinaus.
+
+Ich lerne von den Enten.
+
+Blauer Himmel.
+Wolken türmen sich.
+Ein kaltes Meer.
+
+Möwen fliegen.
+Stürmische Wellen.
+Starker Wind.
+Ich stehe am Meer.
+
+![20270102ersteschritt](https://piwigo.schickl.de/i.php?/upload/2027/01/02/20270102131044-9e954293-me.jpg)
+
+「強風も　かもに習いて　歩きます・・・」
+
+「青空と　もくもく雲と　寒い海」
+
+「かもめ飛ぶ　荒波強風　海に立つ」
   
